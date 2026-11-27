@@ -16,7 +16,7 @@ executable.
 
 Example to run the game:
 ```bash
-git clone https://github.com/zoni527/rush_wordle.git && cd rush_wordle
+git clone https://github.com/zoni527/rush-wordle.git && cd rush-wordle
 chmod +x wordle_game.sh
 ./wordle_game.sh
 ```
